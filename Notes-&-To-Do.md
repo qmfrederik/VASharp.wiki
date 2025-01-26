@@ -16,3 +16,5 @@ libva is usable on multiple platforms:
 For color space conversion, consider [libyuv](https://chromium.googlesource.com/libyuv/libyuv/)
 
 references:
+- https://github.com/intel/libva-utils/
+- https://github.com/gbeauchesne/hwdecode-demos
