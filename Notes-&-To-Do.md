@@ -18,3 +18,4 @@ For color space conversion, consider [libyuv](https://chromium.googlesource.com/
 references:
 - https://github.com/intel/libva-utils/
 - https://github.com/gbeauchesne/hwdecode-demos
+- https://lalitm.com/hw-encoding-raspi/
