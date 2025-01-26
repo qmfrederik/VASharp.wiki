@@ -19,3 +19,5 @@ references:
 - https://github.com/intel/libva-utils/
 - https://github.com/gbeauchesne/hwdecode-demos
 - https://lalitm.com/hw-encoding-raspi/
+- https://codestation.ch/
+- https://hexed.it/
